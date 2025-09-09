@@ -1,0 +1,21 @@
+.header{
+    height:50px;
+    display: flex;
+    flex-direction: row;
+}
+.left-section{
+    background-color: aqua;
+    width: 150px;
+}
+.middle-section{
+    background-color: rgb(235, 140, 16);
+    flex: 1;
+    margin-left: 90px;
+    margin-right: 60px;
+    max-width: 450px;
+
+}
+.right-section{
+    background-color: blueviolet;
+    width: 300px;
+}
